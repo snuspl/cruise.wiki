@@ -49,7 +49,7 @@ We believe the base API of Shuffle Service is pushing tuples because even sender
 ### 2. Workflow
 ![Shuffle Service Workflow](http://i.imgur.com/jh4sAH7.png)
 
-1. A user registers a `ShuffleDescription`. The user can register more than one `ShuffleDescriptions`.
+1. A user registers a `ShuffleDescription`. The user can register more than one `ShuffleDescription`s.
 
 2. `ShuffleDriver` instantiates a `ShuffleManager` and returns it.
 
