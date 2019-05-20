@@ -76,3 +76,14 @@ Type "help()" for help
 References:
 * http://www.gurobi.com/documentation/7.0/quickstart_windows/academic_validation.html
 * https://groups.google.com/forum/#!topic/gurobi/MaEP4cun8o8
+
+
+
+# Alternative methods (2019/05/20)
+
+Unfortunately, the above method did not work due to "tls handshake timeout".
+
+https://sproul.xyz/blog/posts/gurobi-academic-validation.html
+http://installfights.blogspot.com/2018/04/how-to-install-gurobi-in-ubuntu-1804.html
+
+an additional argument "version=8" should be used when using Gurobi version 8 (otherwise the Gurobi server will return a license for version 7)
