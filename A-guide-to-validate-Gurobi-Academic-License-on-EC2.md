@@ -79,7 +79,7 @@ References:
 
 
 
-# Alternative methods (2019/05/20)
+# Alternative methods (Updated on 2019/05/20)
 
 Unfortunately, the above method did not work due to "tls handshake timeout".
 
