@@ -87,3 +87,5 @@ https://sproul.xyz/blog/posts/gurobi-academic-validation.html
 http://installfights.blogspot.com/2018/04/how-to-install-gurobi-in-ubuntu-1804.html
 
 an additional argument "version=8" should be used when using Gurobi version 8 (otherwise the Gurobi server will return a license for version 7)
+
+For Gurobi 9, it can help to add flag --http to avoid https.
